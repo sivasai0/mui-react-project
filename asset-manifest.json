@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/mui-react-project/static/css/main.f855e6bc.css",
+    "main.js": "/mui-react-project/static/js/main.b3286ef6.js",
+    "static/js/453.69f3745b.chunk.js": "/mui-react-project/static/js/453.69f3745b.chunk.js",
+    "static/media/ISB.png": "/mui-react-project/static/media/ISB.b0a0003021d47d9a6d9f.png",
+    "static/media/banner.png": "/mui-react-project/static/media/banner.7a140d058c92c39332c0.png",
+    "static/media/JBIMS.png": "/mui-react-project/static/media/JBIMS.8f151e4ce5c4a78b6cc8.png",
+    "static/media/Amity.png": "/mui-react-project/static/media/Amity.2ece796fac4177d9b0ca.png",
+    "static/media/XLRI.png": "/mui-react-project/static/media/XLRI.2572ec52b05f202f3ee3.png",
+    "static/media/FORE.png": "/mui-react-project/static/media/FORE.874879450a02f050cf3e.png",
+    "static/media/about1.png": "/mui-react-project/static/media/about1.1fee415f63f5280e5cbc.png",
+    "static/media/SIBM.png": "/mui-react-project/static/media/SIBM.08f16962852728ab811b.png",
+    "static/media/SPJIMR.png": "/mui-react-project/static/media/SPJIMR.640a8b88756ce6902155.png",
+    "static/media/MDI.png": "/mui-react-project/static/media/MDI.2cca9959cc807f6048f4.png",
+    "static/media/TISS.png": "/mui-react-project/static/media/TISS.c43e84c3994d1a074a6a.png",
+    "static/media/IMT.png": "/mui-react-project/static/media/IMT.977609f02e12314e0bba.png",
+    "static/media/GLIM.png": "/mui-react-project/static/media/GLIM.5fd58fa9542cd96a7b78.png",
+    "static/media/NMIMS.png": "/mui-react-project/static/media/NMIMS.871dc218ec7064d6395a.png",
+    "static/media/about.png": "/mui-react-project/static/media/about.4774d0e9b1a552d9504a.png",
+    "static/media/Logo.png": "/mui-react-project/static/media/Logo.8f651ca6d96e9f85bd97.png",
+    "index.html": "/mui-react-project/index.html",
+    "main.f855e6bc.css.map": "/mui-react-project/static/css/main.f855e6bc.css.map",
+    "main.b3286ef6.js.map": "/mui-react-project/static/js/main.b3286ef6.js.map",
+    "453.69f3745b.chunk.js.map": "/mui-react-project/static/js/453.69f3745b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.b3286ef6.js"
+  ]
+}
