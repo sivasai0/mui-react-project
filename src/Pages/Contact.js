@@ -260,18 +260,6 @@ export default function Contact() {
           Message sent successfully!
         </Alert>
       </Snackbar>
-      <Box sx={{ mt: 6, width: "100%" }}>
-        <iframe
-          title="College Location"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3245.3977000068135!2d77.56768787411993!3d12.946133515438031!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15eb1e779041%3A0xeaf1f608433aec66!2sGetMyCollege!5e1!3m2!1sen!2sin!4v1766144866877!5m2!1sen!2sin"
-          width="100%"
-          height="450"
-          style={{ border: 0 }}
-          allowFullScreen=""
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-        />
-      </Box>
     </Box>
   );
 }

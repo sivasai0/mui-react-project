@@ -158,8 +158,13 @@ const Colleges = () => {
       {/* COLLEGE CARDS */}
       {filteredColleges.map((college) => (
         <Grid item xs={12} sm={6} md={4} key={college.id}>
-          <Card sx={{ height: "100%" }}>
-
+          <Card
+            sx={{
+              height: "100%",
+              display: "flex",
+              flexDirection: "column"
+            }}
+          >
             <CardMedia
               component="img"
               height="160"
@@ -167,7 +172,7 @@ const Colleges = () => {
               alt={college.name}
             />
 
-            <CardContent>
+            <CardContent sx={{ flexGrow: 1 }}>
               <h3>{college.name}</h3>
               <p><b>{college.university}</b></p>
               <p>📍 {college.location}</p>

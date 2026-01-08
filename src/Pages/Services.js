@@ -4,62 +4,56 @@ import {
   CardContent,
   Typography
 } from "@mui/material";
+import { useLocation } from "react-router-dom";
 
 import SchoolIcon from "@mui/icons-material/School";
 import WorkIcon from "@mui/icons-material/Work";
 import CompareArrowsIcon from "@mui/icons-material/CompareArrows";
-import DescriptionIcon from "@mui/icons-material/Description";
-import MonetizationOnIcon from "@mui/icons-material/MonetizationOn";
-import SupportAgentIcon from "@mui/icons-material/SupportAgent";
 
 const services = [
   {
+    id: "admission",
     title: "Admission Guidance",
     desc:
-      "We help students choose the right college and course based on interests, marks, and career goals.",
+      "We help students choose the right MBA college and specialization based on interests, scores, and career goals.",
     icon: <SchoolIcon />
   },
   {
+    id: "career",
     title: "Career Counselling",
     desc:
-      "Expert guidance to understand career options and plan a successful future.",
+      "Expert mentoring to understand MBA career paths, roles, industries, and long-term growth opportunities.",
     icon: <WorkIcon />
   },
   {
-    title: "College Comparisons",
+    id: "placements",
+    title: "Placement Programs",
     desc:
-      "Compare colleges, fees, placements, and rankings to make informed decisions.",
+      "Structured placement preparation including resume building, interview training, and recruiter connections.",
     icon: <CompareArrowsIcon />
-  },
-  {
-    title: "Application Support",
-    desc:
-      "Complete assistance with forms, documents, and admission procedures.",
-    icon: <DescriptionIcon />
-  },
-  {
-    title: "Scholarship Assistance",
-    desc:
-      "Explore scholarships and financial aid options to reduce education costs.",
-    icon: <MonetizationOnIcon />
-  },
-  {
-    title: "Post-Admission Support",
-    desc:
-      "Continuous guidance even after admission for academics and campus life.",
-    icon: <SupportAgentIcon />
   }
 ];
 
 const Services = () => {
+  const location = useLocation();
+
+  // READ QUERY PARAM
+  const query = new URLSearchParams(location.search);
+  const selectedType = query.get("type");
+
+  // FILTER SERVICES
+  const filteredServices = selectedType
+    ? services.filter((service) => service.id === selectedType)
+    : services;
+
   return (
     <Grid
       container
       spacing={4}
       sx={{
-        padding: "60px 40px",
+        padding: "80px 40px",
         backgroundColor: "#f6f9fc",
-        paddingBottom: "120px"
+        paddingBottom: "140px"
       }}
     >
       {/* HEADER */}
@@ -68,13 +62,13 @@ const Services = () => {
           Our Services
         </Typography>
         <Typography color="text.secondary">
-          We support students at every step of their education journey
+          End-to-end support for MBA aspirants at every stage of their journey
         </Typography>
       </Grid>
 
       {/* SERVICE CARDS */}
-      {services.map((service, index) => (
-        <Grid item xs={12} sm={6} md={4} key={index}>
+      {filteredServices.map((service) => (
+        <Grid item xs={12} sm={6} md={4} key={service.id}>
           <Card
             sx={{
               height: "100%",

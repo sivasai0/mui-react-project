@@ -24,13 +24,13 @@ const Header = () => {
     <Box
       sx={{
         backgroundColor: "#ffffff",
-        boxShadow: "0 2px 10px rgba(0,0,0,0.08)",
+        boxShadow: "0 2px 12px rgba(0,0,0,0.08)",
         position: "sticky",
         top: 0,
         zIndex: 1000
       }}
     >
-      <Grid container alignItems="center" sx={{ padding: "12px 40px" }}>
+      <Grid container alignItems="center" sx={{ padding: "14px 40px" }}>
 
         {/* LOGO */}
         <Grid item xs={12} sm={4} md={2}>
@@ -53,7 +53,7 @@ const Header = () => {
           alignItems="center"
           gap={5}
         >
-          {["Home", "Colleges", "About",].map((item) => (
+          {["Home", "Colleges", "About", "Placements"].map((item) => (
             <Button
               key={item}
               onClick={() => navigate(`/${item.toLowerCase()}`)}
@@ -93,34 +93,23 @@ const Header = () => {
             anchorEl={anchorEl}
             open={Boolean(anchorEl)}
             onClose={handleClose}
-            MenuListProps={{
-              onMouseLeave: handleClose
-            }}
-            sx={{
-              mt: 1
-            }}
+            MenuListProps={{ onMouseLeave: handleClose }}
+            sx={{ mt: 1 }}
           >
-            <MenuItem onClick={() => handleNavigate("/services")}>
-              Admission Guidance
+            <MenuItem onClick={() => handleNavigate("/services?type=admission")}>
+                Admission Guidance
             </MenuItem>
-            <MenuItem onClick={() => handleNavigate("/services")}>
-              Career Counselling
+
+            <MenuItem onClick={() => handleNavigate("/services?type=career")}>
+                Career Counselling
             </MenuItem>
-            <MenuItem onClick={() => handleNavigate("/services")}>
-              College Comparisons
-            </MenuItem>
-            <MenuItem onClick={() => handleNavigate("/services")}>
-              Application Support
-            </MenuItem>
-            <MenuItem onClick={() => handleNavigate("/services")}>
-              Scholarship Assistance
-            </MenuItem>
-            <MenuItem onClick={() => handleNavigate("/services")}>
-              Post-Admission Support
+
+            <MenuItem onClick={() => handleNavigate("/services?type=placements")}>
+                Placement Programs
             </MenuItem>
           </Menu>
 
-          {/* CONTACT BUTTON */}
+          {/* CONTACT */}
           <Button
             onClick={() => navigate("/contact")}
             sx={{
@@ -138,7 +127,7 @@ const Header = () => {
           </Button>
         </Grid>
 
-        {/* SIGNUP BUTTON */}
+        {/* SIGNUP */}
         <Grid item xs={12} sm={2} md={2} display="flex" justifyContent="flex-end">
           <Button
             variant="contained"

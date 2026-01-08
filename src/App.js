@@ -13,21 +13,25 @@ import About from './Pages/About';
 import Services from './Pages/Services';
 import Signup from './Pages/Signup';
 import Contact from './Pages/Contact';
+import Placements from "./Pages/Placement";
+
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/mui-react-project">
       <ScrollToTop />
       <Grid container>
         <Grid item xs={12}>
           <Header />
           <Routes>
+            <Route path="/" element={<Home />} />
             <Route path="/home" element={<Home />} />
             <Route path="/colleges" element={<Colleges/>} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/signup" element={<Signup />} />
             <Route path="/Contact" element={<Contact />} />
+            <Route path="/placements" element={<Placements />} />
           </Routes>
           <Footer />
 

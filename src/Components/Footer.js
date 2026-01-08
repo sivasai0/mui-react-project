@@ -18,7 +18,8 @@ const Footer = () => {
           <Link to="/" style={linkStyle}>Home</Link><br />
           <Link to="/colleges" style={linkStyle}>Colleges</Link><br />
           <Link to="/about" style={linkStyle}>About</Link><br />
-          <Link to="/services" style={linkStyle}>Services</Link>
+          <Link to="/services" style={linkStyle}>Services</Link><br />
+          <Link to="/placements" style={linkStyle}>Placements</Link>
         </Grid>
 
         <Grid item xs={12} md={4}>
